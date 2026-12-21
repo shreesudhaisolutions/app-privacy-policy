@@ -114,8 +114,7 @@ We may update this privacy policy from time to time. Continued use of the app af
 
 If you have questions about this privacy policy, contact:
 
-**[ysaindane0@gmail.com]**  
-Replace with your support email before publishing.
+**ysaindane0@gmail.com**
 
 ---
 
